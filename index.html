@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <!-- first page -->
+    <div class="back">
+        <img src="img/background.jpg" alt="" object-fit: cover;>
+    </div>
+    <div class="main">
+            <h1>Haiii!!!</h1>
+            <h2>titaaa😊</h2>
+            <br>
+            <button>Enjoy this website</button>
+    </div>
+
+    <!-- scnd page -->
+    <div class="second">
+        <p class="title">a simple quotes only for you</p>
+        <br><br><br><br>
+        <h1 class="animasi">Dear Taa</h1>
+        <h3 class="animasi">"Never be afraid to make small steps, as long as you never stop moving forward. Every effort you make and every challange you overcome today brings you closer to the beautiful future you dream of. Keep believing in yourself. You are far stronger than u know."🌙💙</h3>
+    </div>
+
+    <!-- thrd page  = quotes -->
+    <div class="third">
+        <br><br><br><br>
+        <p class="title" class="animasi">a piece of heaven</p>
+        <br><br><br><br><br><br><br><br>
+        <h1>Your Gallery</h1>
+        <br>
+        <div class="gallery" >
+            <img src="img/foto 4.jpeg" alt="" class="animasi">
+            <button class="animasi">gorgeous</button>
+            <img src="img/foto 1.jpeg" alt="" class="animasi">
+            <button class="animasi">pretty</button>
+            <img src="img/foto 3.jpeg" alt="" class="animasi">
+            <button class="animasi">goddess</button>
+            <img src="img/foto 2.jpeg" alt="" class="animasi">
+            <button class="animasi">enchantress</button>
+            <img src="img/foto 5.jpeg" alt="" class="animasi">
+            <button class="animasi">treasure</button>
+        </div>
+    </div>
+
+    <!-- fourth page = gallery -->
+    <div class="fourth">
+        <div class="last" class="animasi">
+            <h1>>_<</h1>
+            <h3>Thank you for sticking around this far, Keep Going!</h3>
+            <p class="copyright">copyright by rangga</p>
+        </div>
+    </div>
+
+
+    <!-- Tombol Play/Pause Musik -->
+<div class="music-control">
+    <button id="toggleMusic"> ♫ > play</button>
+</div>
+
+<!-- Audio -->
+<audio id="bgm">
+    <source src="Nothing.mp3" type="audio/mp3">
+</audio>
+
+    <audio autoplay >
+        <source src="Nothing.mp3" type="audio/mp3">
+    </audio>
+
+
+    <script>
+        const music = document.getElementById('bgm');
+        const toggleBtn = document.getElementById('toggleMusic');
+    
+        toggleBtn.addEventListener('click', () => {
+            if (music.paused) {
+                music.play();
+                toggleBtn.textContent = ' ♫ > pause';
+            } else {
+                music.pause();
+                toggleBtn.textContent = ' ♫ > play';
+            }
+        });
+    </script>
+    
+</body>
+</html>
